@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WebQuest - Title Page</title>
+
+<link rel="icon" sizes="192x192"
+href="https://www.wix.com/favicon.ico"
+type="image/x-icon"/>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.hero{
+
+    position:relative;
+    height:340px;
+
+    background-image:
+        linear-gradient(rgba(8,17,34,.55),rgba(8,17,34,.55)),
+        url("https://images.unsplash.com/photo-1500674425229-f692875b0ab7?w=1600");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+
+}
+
+.hero::after{
+
+    content:"⚡";
+
+    position:absolute;
+
+    right:40px;
+    bottom:-35px;
+
+    font-size:250px;
+
+    color:#f4c542;
+
+    opacity:.08;
+
+    transform:rotate(-18deg);
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:4rem;
+
+    letter-spacing:3px;
+
+    margin:0;
+
+}
+
+.hero h2{
+
+    color:#f6c546;
+
+    font-weight:300;
+
+    margin-top:10px;
+
+    letter-spacing:1px;
+
+}
+
+.cover{
+
+    padding:55px 70px;
+
+}
+
+.info{
+
+    display:grid;
+
+    grid-template-columns:160px 1fr;
+
+    row-gap:25px;
+
+    column-gap:40px;
+
+    margin-top:35px;
+
+    max-width:760px;
+
+}
+
+.label{
+
+    font-size:.85rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    color:#8c96a5;
+
+}
+
+.value{
+
+    font-size:1.05rem;
+
+    color:#273043;
+
+    border-bottom:1px solid #d9d9d9;
+
+    padding-bottom:10px;
+
+}
+
+.quote{
+
+    margin-top:60px;
+
+    font-size:1.1rem;
+
+    font-style:italic;
+
+    color:#555;
+
+    line-height:1.7;
+
+    max-width:700px;
+
+}
+
+.logo{
+
+    margin-top:60px;
+
+    text-align:center;
+
+}
+
+.logo img{
+
+    width:120px;
+
+    opacity:.85;
+
+}
+
+.start{
+
+    margin-top:45px;
+
+    text-align:center;
+
+    font-size:1rem;
+
+    color:var(--primary-color);
+
+    font-weight:bold;
+
+}
+
+@media(max-width:800px){
+
+.hero{
+
+height:260px;
+
+}
+
+.hero h1{
+
+font-size:2.8rem;
+
+}
+
+.cover{
+
+padding:35px;
+
+}
+
+.info{
+
+grid-template-columns:1fr;
+
+row-gap:10px;
+
+}
+
+.label{
+
+margin-top:15px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="shared-layout"></div>
+
+<main>
+
+<div class="content-card" style="padding:0;overflow:hidden;">
+
+<div class="hero">
+
+<div>
+
+<h1>WEBQUEST</h1>
+
+<h2>E-Learning: Trends &amp; Challenges</h2>
+
+</div>
+
+</div>
+
+<div class="cover">
+
+<div class="info">
+
+<div class="label">Subject</div>
+
+<div class="value">
+E-Learning: Trends &amp; Challenges
+</div>
+
+<div class="label">Author</div>
+
+<div class="value">
+ESTHER MARIELA CACOANGO CACOANGO
+</div>
+
+<div class="label">Instructor</div>
+
+<div class="value">
+Mgtr. Jorge Zambrano Pachay
+</div>
+
+<div class="label">Date</div>
+
+<div class="value">
+June 30, 2026
+</div>
+
+</div>
+
+<p class="quote">
+
+"Technology transforms education, but meaningful learning
+depends on curiosity, collaboration, and critical thinking."
+
+</p>
+
+<div class="logo">
+
+<img src="logo_unemi.png" alt="UNEMI Logo">
+
+</div>
+
+<p class="start">
+
+Use the sidebar to begin the WebQuest.
+
+</p>
+
+</div>
+
+</div>
+
+</main>
+
+<script src="shared-layout.js"></script>
+
+</body>
+</html>

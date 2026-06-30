@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WebQuest - Task</title>
+
+<link rel="icon" sizes="192x192"
+href="https://www.wix.com/favicon.ico"
+type="image/x-icon"/>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.task-layout{
+    display:grid;
+    grid-template-columns:1.2fr .9fr;
+    gap:45px;
+    align-items:center;
+}
+
+.task-text h1{
+    margin-top:0;
+    margin-bottom:15px;
+    font-size:2.3rem;
+}
+
+.task-text p{
+    line-height:1.8;
+    color:#444;
+}
+
+.task-list{
+    margin:30px 0;
+    padding-left:22px;
+}
+
+.task-list li{
+    margin-bottom:16px;
+    line-height:1.7;
+}
+
+.task-image{
+    text-align:center;
+}
+
+.task-image img{
+    width:100%;
+    border-radius:14px;
+    box-shadow:0 12px 35px rgba(0,0,0,.18);
+}
+
+.caption{
+    margin-top:12px;
+    font-size:.9rem;
+    color:#777;
+    font-style:italic;
+}
+
+.goal-box{
+
+    margin-top:35px;
+    padding-top:20px;
+
+    border-top:2px solid var(--accent-color);
+
+}
+
+.goal-box h2{
+
+    margin-bottom:15px;
+
+}
+
+.goal-box p{
+
+    margin:0;
+
+}
+
+@media(max-width:900px){
+
+.task-layout{
+
+grid-template-columns:1fr;
+
+}
+
+.task-image{
+
+order:-1;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="shared-layout"></div>
+
+<main>
+
+<div class="content-card">
+
+<div class="task-layout">
+
+<div class="task-text">
+
+<h1>The Task</h1>
+
+<p>
+
+Your mission is to investigate the basic principles of electricity and demonstrate your understanding by building a working virtual circuit.
+
+Throughout this WebQuest, you will explore how electrical energy flows, identify the function of essential circuit components, and apply your knowledge by creating a simple LED circuit in Tinkercad.
+
+</p>
+
+<div class="goal-box">
+
+<h2>Your final product</h2>
+
+<ol class="task-list">
+
+<li>Research the basic concepts of electricity using the provided resources.</li>
+
+<li>Watch the instructional videos and complete the Key-Term Decoder activity.</li>
+
+<li>Build a functional LED circuit in <strong>Tinkercad Circuits</strong>.</li>
+
+<li>Test your design until the LED lights correctly.</li>
+
+<li>Submit your Tinkercad project link using the Google Form.</li>
+
+</ol>
+
+<p>
+
+By the end of this activity, you will have created a complete virtual electrical circuit while demonstrating your understanding of the fundamental concepts of electricity.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="task-image">
+
+<img src="circuit-the-task.jpg"
+alt="Completed LED Circuit">
+
+<p class="caption">
+
+Target outcome: a successfully powered LED circuit built in Tinkercad.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+<script src="shared-layout.js"></script>
+
+</body>
+</html>
